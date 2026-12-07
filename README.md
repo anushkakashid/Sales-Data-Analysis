@@ -1,6 +1,6 @@
 # Sales Data Analysis using Python
 ## project overview 
-this project analysis sales data using python to understand prodyuct performance and business revenue
+this project analysis sales data using python to understand product performance and business revenue
 
 ## Technologies Used
 -python
